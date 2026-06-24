@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote</title>
+    <style>
+      body {
+        margin: 0;
+        background: #000;
+        color: #fff;
+        width: 1080px;
+        height: 1350px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      }
+      .wrap {
+        width: 900px;
+        padding: 80px 60px;
+        box-sizing: border-box;
+        text-align: center;
+        font-size: 62px;
+        line-height: 1.15;
+        font-weight: 800;
+        white-space: pre-wrap;
+      }
+      .handle {
+        margin-top: 28px;
+        font-size: 28px;
+        font-weight: 700;
+        opacity: 0.9;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div id="quote">{{quote}}</div>
+      <div class="handle">{{handle}}</div>
+    </div>
+  </body>
+</html>
+
